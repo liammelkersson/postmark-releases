@@ -15,7 +15,7 @@ how you use the app.
 
 - **Your mail.** Postmark talks directly to Microsoft, Google and Apple. Email is fetched from them and sent through
   them, never through us.
-- **Sign-in tokens and app passwords.** Stored only in your Mac's keychain. Never in files, settings or logs.
+- **Sign-in tokens and app passwords.** Stored only in your Mac's keychain, including the token from Sign in with Google. Never in files, settings or logs.
 - **A cache of headers and previews,** so the inbox opens instantly. Full emails are never stored on disk; they are
   fetched again when you open them. Removing Postmark and its caches removes this.
 - **Settings,** such as your signature, rules and blocked senders, in the app's own preferences on your Mac.
@@ -27,7 +27,7 @@ how you use the app.
 | Service | When | What it receives |
 | --- | --- | --- |
 | Microsoft (`login.microsoftonline.com`, `graph.microsoft.com`) | You add a Microsoft account | Your sign-in, then requests for your mail, and for your calendar the first time you answer a meeting invite |
-| Google (`imap.gmail.com`, `smtp.gmail.com`) | You add a Gmail account | Your address and app password, then requests for your mail |
+| Google (`accounts.google.com`, `oauth2.googleapis.com`, `imap.gmail.com`, `smtp.gmail.com`) | You add a Gmail account | Your Google sign-in (or your address and app password), then requests for your mail |
 | Apple (`imap.mail.me.com`, `smtp.mail.me.com`) | You add an iCloud account | Your address and app password, then requests for your mail |
 | DuckDuckGo favicons (`icons.duckduckgo.com`) | A sender has no bundled logo | The sender's web domain (like `example.com`), never your address or the email |
 | svgl.app (`api.svgl.app`, `svgl.app`) | A sender is a brand in svgl's list | The list itself, and that brand's logo file |
