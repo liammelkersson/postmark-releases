@@ -59,6 +59,8 @@ has to allow Postmark first.
 - Sender logos come from files in the app, svgl.app and DuckDuckGo. No lookup tells anyone who emails you.
 - The only other connection is the update check, to GitHub.
 
+Read the full [privacy policy](https://liammelkersson.github.io/postmark-releases/privacy/).
+
 ## Feedback
 
 Found a bug or miss something? Email Liam at [liammelkersson@live.se](mailto:liammelkersson@live.se).
